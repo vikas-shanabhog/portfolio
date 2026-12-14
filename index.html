@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vikas Shanabhog | Terminal portfolio</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%27-48%20-1909%202430%202430%27%3E%3Cstyle%3Epath%7Bfill%3A%238a4b00%7D%40media%28prefers-color-scheme%3Adark%29%7Bpath%7Bfill%3A%23ffbf66%7D%7D%3C/style%3E%3Cpath%20d%3D%27M606%20-256%20867%20-1386H1203L803%200H397L-1%20-1386H347ZM2336%20-405Q2336%20-276%202268.5%20-177.0Q2201%20-78%202075.0%20-22.0Q1949%2034%201772%2034Q1576%2034%201443.5%20-23.5Q1311%20-81%201224%20-166L1390%20-350Q1467%20-283%201560.0%20-246.5Q1653%20-210%201764%20-210Q1833%20-210%201885.0%20-230.0Q1937%20-250%201966.0%20-288.0Q1995%20-326%201995%20-380Q1995%20-431%201972.0%20-466.0Q1949%20-501%201894.5%20-529.0Q1840%20-557%201743%20-586Q1581%20-636%201482.5%20-696.0Q1384%20-756%201339.5%20-835.0Q1295%20-914%201295%20-1019Q1295%20-1146%201365.5%20-1236.0Q1436%20-1326%201555.0%20-1373.5Q1674%20-1421%201817%20-1421Q1978%20-1421%202101.0%20-1374.5Q2224%20-1328%202314%20-1242L2159%20-1064Q2089%20-1123%202008.0%20-1151.5Q1927%20-1180%201843%20-1180Q1781%20-1180%201734.0%20-1164.5Q1687%20-1149%201661.0%20-1119.0Q1635%20-1089%201635%20-1044Q1635%20-1000%201660.0%20-970.0Q1685%20-940%201747.0%20-913.5Q1809%20-887%201919%20-852Q2050%20-812%202143.5%20-756.5Q2237%20-701%202286.5%20-617.0Q2336%20-533%202336%20-405Z%27/%3E%3C/svg%3E">
+<meta name="claude:search" content="Portfolio of Vikas Shanabhog, a full-stack developer, styled as a command-line terminal. Visitors type or tap commands to see skills, experience, projects and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--fg:#e8e8e8;--dim:#a8a8a8;--hi:#5fd7ff;--pr:#4a90ff;--line:#383838;--acc:#ffbf66;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{color-scheme:light;--bg:#fff;--fg:#1c1c1c;--dim:#555;--hi:#00647f;--pr:#1656c4;--line:#c8c8c8;--acc:#8a4b00}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 "Fira Code","DejaVu Sans Mono",Consolas,monospace}
+main{max-width:760px;margin:0 auto;padding:24px 16px 40px}
+h1{font-size:clamp(34px,8vw,48px);line-height:1.2;font-weight:700;margin:0;color:var(--acc)}
+b{font-weight:700;color:var(--acc)}
+.row .pr{color:var(--hi)}
+p{margin:4px 0}ul{margin:4px 0;padding-left:20px}
+a{color:var(--hi);word-spacing:-.3em}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.row{display:grid;grid-template-columns:14ch 1fr;padding-left:2ch;margin:0}
+.dim{color:var(--dim)}.pr{color:var(--pr);white-space:pre-wrap;font-weight:700}
+.block{margin:0 0 18px;overflow-wrap:anywhere}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px;padding-bottom:16px;border-bottom:1px dashed var(--line)}
+button{font:inherit;background:none;color:var(--fg);border:1px solid var(--line);border-radius:3px;padding:3px 10px;cursor:pointer}
+button:hover{border-color:var(--hi);color:var(--hi)}
+:focus-visible{outline:2px solid var(--pr);outline-offset:2px}
+label{display:flex;flex-wrap:wrap;align-items:baseline}
+input{flex:1;min-width:12ch;padding:0;font:inherit;font-size:18px;background:none;border:0;color:var(--fg);caret-color:var(--pr)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-top:12px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+input:focus,input:focus-visible{outline:none;box-shadow:none}
+.line{position:relative;display:flex;flex:1;min-width:12ch;font-size:18px;overflow:hidden}
+.line input{width:100%;caret-color:transparent}
+#cur{position:absolute;top:15%;height:70%;width:2px;left:0;background:var(--fg);animation:blink 1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+:root[data-theme="light"] #cur{background:#000}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="top"><h1>Vikas Shanabhog</h1><button id="theme" type="button"></button></div>
+<p>Full-stack developer</p>
+<p class="dim">Type a command and press Enter, or tap one below.</p>
+<nav id="nav"></nav>
+</header>
+<div id="out" aria-live="polite"></div>
+<label><span class="pr">vikas@portfolio:~$ </span><span class="line"><input id="in" autofocus autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Command"><span id="cur" aria-hidden="true"></span></span></label>
+</main>
+<script>
+const link=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+const list=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+const cmds={
+help:['show all commands',()=>''+Object.entries(cmds).map(([k,v])=>`<p class="row"><span class="pr">${k}</span><span>${v[0]}</span></p>`).join('')],
+about:['who I am',()=>'<p>I build full-stack and machine learning projects, and have frontend internship experience with production-grade Next.js applications. I have strong fundamentals in C and Python, learn quickly and enjoy working in a team.</p>'],
+skills:['what I work with',()=>list(['Languages: Java, Python, JavaScript','Web: HTML, CSS, React JS, Next.js, Bootstrap, Tailwind CSS','Backend and databases: Node.js, Express, Django, MySQL, MongoDB','Tools and deployment: Git, GitHub, Vercel, Render, Netlify'])],
+experience:['where I’ve worked',()=>'<p><b>Assistant Professor, K. S. School of Engineering and Management</b></p><p class="dim">Aug 2025 - Present</p>'+list(['Teach C Programming and Python to undergraduate students.','Design lab exercises that build programming logic and debugging skills.','Mentor students on coding best practices.'])+'<p><b>Frontend Developer Intern, Sapio Labs</b></p><p class="dim">Nov 2024 - Jan 2025</p>'+list(['Implemented dynamic menus and routing with Next.js.','Built secure, responsive login and registration forms.','Debugged UI issues and ran performance testing before production deployment.'])],
+projects:['things I’ve built',()=>'<p><b>Tiffin Rush</b>: MERN food ordering platform</p>'+list(['RESTful APIs with Express; MongoDB with Mongoose','JWT authentication and role-based authorization','Fastbot AI integration',link('https://github.com/vikas-shanabhog/tiffin_rush','Source code')+' | '+link('https://tiffin-rush.vercel.app/','Live demo')])+'<p><b>AI-Powered Job Recommendation System</b>: Django, Python, Tailwind CSS</p>'+list(['Random Forest model predicts job roles from forms and resumes','Resume parsing and live job listings via the Remotive API',link('https://github.com/vikas9872/jobrecommendationsystemproject','Source code')+' | '+link('https://jobrecommendationsystemproject.onrender.com/','Live demo')])],
+contact:['reach me',()=>list(['Email: '+link('mailto:vikas.v.shanabhog@gmail.com','vikas.v.shanabhog@gmail.com'),'GitHub: '+link('https://github.com/vikas-shanabhog','vikas-shanabhog'),'LinkedIn: '+link('https://www.linkedin.com/in/shanabhogvikas','shanabhogvikas')])],
+clear:['clear the screen',null]
+};
+const out=document.getElementById('out'),inp=document.getElementById('in'),hist=[];let pos=0;
+const esc=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+function run(raw){
+  const c=raw.trim().toLowerCase();if(!c)return;
+  hist.push(c);pos=hist.length;
+  const k=c.replace(/^(vikas(\s+|$))?-*/,'')||'help';
+  if(k==='clear'){out.innerHTML='';return}
+  const d=document.createElement('div');d.className='block';
+  d.innerHTML=`<p><span class="pr">vikas@portfolio:~$ </span>${esc(c)}</p>`+(Object.hasOwn(cmds,k)&&cmds[k][1]?cmds[k][1]():`<p>Command not found: ${esc(c)}. Type <span class="pr">help</span> to see the list.</p>`);
+  out.append(d);d.style.scrollMarginTop=document.querySelector('header').offsetHeight+'px';d.scrollIntoView({block:'nearest'});
+}
+for(const k in cmds){const b=document.createElement('button');b.textContent=k;b.onclick=()=>run(k);document.getElementById('nav').append(b)}
+inp.addEventListener('keydown',e=>{
+  if(e.key==='Enter'){run(inp.value);inp.value='';inp.scrollIntoView({block:'nearest'})}
+  else if(e.key==='ArrowUp'||e.key==='ArrowDown'){e.preventDefault();pos=Math.max(0,Math.min(hist.length,pos+(e.key==='ArrowUp'?-1:1)));inp.value=hist[pos]||''}
+  else if(e.key==='Tab'&&inp.value){const m=Object.keys(cmds).find(k=>k.startsWith(inp.value.toLowerCase()));if(m&&m!==inp.value){e.preventDefault();inp.value=m}}
+});
+const themeBtn=document.getElementById('theme');
+const setTheme=t=>{document.documentElement.dataset.theme=t;themeBtn.textContent=t==='dark'?'light mode':'dark mode'};
+themeBtn.onclick=()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+setTheme('light');
+const cur=document.getElementById('cur');
+const moveCur=()=>requestAnimationFrame(()=>cur.style.left=`calc(${inp.selectionStart}ch - ${inp.scrollLeft}px)`);
+['input','keyup','keydown','click','focus','scroll'].forEach(e=>inp.addEventListener(e,moveCur));
+document.addEventListener('selectionchange',moveCur);
+inp.focus({preventScroll:true});
+</script>
+</body>
+</html>
